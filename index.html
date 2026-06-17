@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>World Photo Auto Poster</title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <div class="app-shell">
+      <aside class="sidebar" aria-label="Main navigation">
+        <div class="brand">
+          <div class="brand-mark">W</div>
+          <div>
+            <strong>World Poster</strong>
+            <span>Travel photo ops</span>
+          </div>
+        </div>
+
+        <nav class="nav">
+          <button class="nav-item active" data-view="dashboard" title="Dashboard"><span>▦</span>ダッシュボード</button>
+          <button class="nav-item" data-view="library" title="Photo library"><span>▥</span>写真ライブラリ</button>
+          <button class="nav-item" data-view="drafts" title="Post drafts"><span>▤</span>投稿候補</button>
+          <button class="nav-item" data-view="insights" title="Insights"><span>◇</span>インサイト</button>
+          <button class="nav-item" data-view="preview" title="Post preview"><span>◫</span>プレビュー</button>
+          <button class="nav-item" data-view="calendar" title="Calendar"><span>□</span>カレンダー</button>
+          <button class="nav-item" data-view="settings" title="Settings"><span>⚙</span>設定</button>
+        </nav>
+
+        <div class="account-switcher">
+          <label for="accountSelect">運用アカウント</label>
+          <select id="accountSelect"></select>
+          <div id="accountSummary" class="account-summary"></div>
+        </div>
+      </aside>
+
+      <main class="main">
+        <header class="topbar">
+          <div>
+            <p class="eyebrow">Local-first posting planner</p>
+            <h1 id="viewTitle">ダッシュボード</h1>
+          </div>
+          <div class="top-actions">
+            <button class="icon-button" id="generateDraftsButton" title="投稿候補を生成">＋</button>
+            <button class="primary-button" id="scanButton">フォルダをスキャン</button>
+          </div>
+        </header>
+
+        <section id="dashboardView" class="view active"></section>
+        <section id="libraryView" class="view"></section>
+        <section id="draftsView" class="view"></section>
+        <section id="insightsView" class="view"></section>
+        <section id="previewView" class="view"></section>
+        <section id="calendarView" class="view"></section>
+        <section id="settingsView" class="view"></section>
+      </main>
+    </div>
+
+    <div id="toast" class="toast" role="status" aria-live="polite"></div>
+    <script src="app.js"></script>
+  </body>
+</html>
